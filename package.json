@@ -1,0 +1,10 @@
+{
+  "name": "debate-live-voting",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Real-time QR-code audience voting for a debate event",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "express": "^4.21.2", "socket.io": "^4.8.1", "qrcode": "^1.5.4", "pg": "^8.13.1" }
+}
